@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://kianstudios.github.io/.com/sitemap.xml
